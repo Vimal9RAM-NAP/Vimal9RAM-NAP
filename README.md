@@ -58,24 +58,23 @@
 
 ###  Web & Frontend
 
-![icons](https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,typescript,react,tailwindcss,bootstrap,sass,redux,vite,nextjs)
+[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,javascript,ts,react,bootstrap,sass,nextjs,vite,redux&perline=10)](https://skill-icons-builder.vercel.app/)
 
 ###  Backend & APIs
 
-![icons](https://go-skill-icons.vercel.app/api/icons?i=nodejs,spring,nestjs,expressjs,fastapi,django,gin,postman)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,spring,nestjs,fastapi,django,postman,express&perline=10)](https://skill-icons-builder.vercel.app/)
 
 ###  Databases
 
-![icons](https://go-skill-icons.vercel.app/api/icons?i=mysql,postgresql,mongodb,sqlite,redis,mariadb,clickhouse,json)
+[![My Skills](https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,redis&perline=10)](https://skill-icons-builder.vercel.app/)
 
 ###  Developer Tools & Package Development
 
-![icons](https://go-skill-icons.vercel.app/api/icons?i=git,github,npm,vscode,vim,neovim,lazyvim,linux)
+[![My Skills](https://skillicons.dev/icons?i=git,github,npm,neovim,vim,linux,kali&perline=10)](https://skill-icons-builder.vercel.app/)
 
 ###  Deployment & Hosting
 
-![icons](https://go-skill-icons.vercel.app/api/icons?i=netlify,vercel,itchio,github)
-
+[![My Skills](https://skillicons.dev/icons?i=netlify,vercel,github&perline=10)](https://skill-icons-builder.vercel.app/)
 
 ###  Game Development
 
