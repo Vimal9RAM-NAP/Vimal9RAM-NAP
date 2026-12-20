@@ -92,9 +92,9 @@
 
 ###  Design & Creative Tools
 
-![icons](https://go-skill-icons.vercel.app/api/icons?i=figma,blender,gimp)
+[![My Skills](https://skillicons.dev/icons?i=figma,blender&perline=10)](https://skill-icons-builder.vercel.app/)
 
-`Canva`
+`Canva`. `Gimp`
 
 ---
 ##  LET'S CONNECT
@@ -138,16 +138,15 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=Vimal9RAM-NAP&show_icons=true&theme=dark&bg_color=0D0D0D&title_color=FF3B3B&text_color=FFFFFF&icon_color=FF3B3B&border_color=000000&border_radius=10&include_all_commits=true&count_private=true" height="170">
+  <img src="https://github-stats-extended.vercel.app/api?username=Vimal9RAM-NAP&show_icons=true&theme=dark&bg_color=0D0D0D&title_color=FF3B3B&text_color=FFFFFF&icon_color=FF3B3B&border_color=000000&border_radius=10&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats">
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Vimal9RAM-NAP&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF3B3B&text_color=FFFFFF&border_color=000000&border_radius=10&langs_count=8" height="170">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vimal9RAM-NAP&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF3B3B&text_color=FFFFFF&border_color=000000&border_radius=10&langs_count=8" height="170" alt="Top Languages">
 
-<br>
+  <br>
 
-<img src="https://streak-stats.demolab.com/?user=Vimal9RAM-NAP&theme=dark&background=0D0D0D&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&border=000000" height="170">
+  <img src="https://streak-stats.demolab.com/?user=Vimal9RAM-NAP&theme=dark&background=0D0D0D&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&border=000000" height="170" alt="GitHub Streak">
 
 </div>
-
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
