@@ -131,7 +131,7 @@
 
 ###  OPEN TO COLLABORATION
 
-**Contact Me? → [Send me an email](mailto:vimalram9087@gmail.com)**
+**Contact Me? → [Send me an email](mailto:vimal9oddjobsram@gmail.com)**
 
 
 ---
